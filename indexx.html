@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steps | Handmade Shoes</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="Media/logo.png">
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video autoplay muted loop playsinline class="video-bg">
+    <source src="Media/BGVid.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <div class="overlay"></div>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">
+      <img src="Media/logo.png" alt="Steps Logo">
+      <span>STEPS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li class="dropdown">
+        <a href="#collection">Collection ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="#collection">All</a></li>
+          <li><a href="#black">Black</a></li>
+          <li><a href="#brown">Brown</a></li>
+          <li><a href="#others">Others</a></li>
+        </ul>
+      </li>
+      <li><a href="cartNew.html">Cart (<span id="cart-count">0</span>)</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <div class="mobile-dropdown">
+      <button class="mobile-dropdown-btn">Collection ▾</button>
+      <div class="mobile-dropdown-content">
+        <a href="#collection">All</a>
+        <a href="#black">Black</a>
+        <a href="#brown">Brown</a>
+        <a href="#others">Others</a>
+      </div>
+    </div>
+    <a href="cart.html">Cart (<span id="cart-count-mobile">0</span>)</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <h1>Steps Handmade Shoes</h1>
+    <p>Step up with <span>STEPS</span> on your foot</p>
+    <p>Every pair of Steps shoes is crafted with passion, precision, and timeless style. Comfort meets elegance in every design.</p>
+    <button>Explore Collection</button>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>At <b>STEPS</b>, we believe shoes are more than just footwear—they’re a statement of identity. Each pair is handmade with premium leather and materials, designed for durability, comfort, and timeless style.</p>
+  </section>
+
+  <!-- Collection Section -->
+  <section class="collection" id="collection">
+    <h2>Our Collection</h2>
+    <div class="filter-btns">
+      <button data-filter="all">All</button>
+      <button data-filter="black">Black</button>
+      <button data-filter="brown">Brown</button>
+      <button data-filter="others">Others</button>
+    </div>
+
+    <div class="collection-grid">
+      <!-- Black Shoe -->
+      <div class="card black">
+        <img src="Media/shoe1.jpg" alt="Classic Black">
+        <h3>Classic Black</h3>
+        <p class="price">₦20,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Classic Black', 20000, 'Media/shoe1.jpg')">🛒</button>
+          <button onclick="addToFavorites('Classic Black')">❤️</button>
+          <button onclick="openModal('Classic Black', 'Media/shoe1.jpg', 20000)">👁️</button>
+        </div>
+      </div>
+
+      <!-- Brown Shoe -->
+      <div class="card brown">
+        <img src="Media/shoe2.jpg" alt="Brown Leather">
+        <h3>Brown Leather</h3>
+        <p class="price">₦25,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Brown Leather', 25000, 'Media/shoe2.jpg')">🛒</button>
+          <button onclick="addToFavorites('Brown Leather')">❤️</button>
+          <button onclick="openModal('Brown Leather', 'Media/shoe2.jpg', 25000)">👁️</button>
+        </div>
+      </div>
+
+      <!-- Others -->
+      <div class="card others">
+        <img src="Media/shoe3.jpg" alt="Trendy Sneakers">
+        <h3>Trendy Sneakers</h3>
+        <p class="price">₦18,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Trendy Sneakers', 18000, 'Media/shoe3.jpg')">🛒</button>
+          <button onclick="addToFavorites('Trendy Sneakers')">❤️</button>
+          <button onclick="openModal('Trendy Sneakers', 'Media/shoe3.jpg', 18000)">👁️</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick View Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img id="modal-img" src="" alt="Shoe Image">
+      <h3 id="modal-title"></h3>
+      <p id="modal-price"></p>
+      <button id="modal-add-cart">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div id="toast-container"></div>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Reach out via email: <a href="mailto:info@steps.com">info@steps.com</a></p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

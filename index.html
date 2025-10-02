@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steps</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="Media/logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+
+
+  <!-- Navbar INSIDE hero -->
+  <nav>
+    <div class="logo">
+      <img src="Media/logo.png" alt="Steps Logo">
+      <span>STEPS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li class="dropdown">
+        <a href="#collection">Collection ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="#collection">All</a></li>
+          <li><a href="#black">Black</a></li>
+          <li><a href="#brown">Brown</a></li>
+          <li><a href="#others">Others</a></li>
+        </ul>
+      </li>
+      <li><a href="cartNew.html">Cart (<span id="cart-count">0</span>)</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <div class="mobile-dropdown">
+      <button class="mobile-dropdown-btn">Collection ▾</button>
+      <div class="mobile-dropdown-content">
+        <a href="#collection">All</a>
+        <a href="#black">Black</a>
+        <a href="#brown">Brown</a>
+        <a href="#others">Others</a>
+      </div>
+    </div>
+    <a href="cart.html">Cart (<span id="cart-count-mobile">0</span>)</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hero content -->
+  <section class="hero" id="hero">
+  <!-- Background Video -->
+  <video autoplay muted loop playsinline class="video-bg">
+    <source src="Media/BGVid.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <div class="hero-content">
+  <h1>Steps Handmade Shoes</h1>
+  <p>Step up with <span>STEPS</span> on your foot</p>
+  <p>Every pair of Steps shoes is crafted with passion, precision, and timeless style. Comfort meets elegance in every design.</p>
+  <button>Explore Collection</button>
+  </div>
+</section>
+
+  <!-- About Us Section -->
+<section class="about" id="about">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>About <span>STEPS</span></h2>
+      <p>
+        At <strong>STEPS</strong>, we believe every shoe tells a story. Our handmade designs blend 
+        tradition with innovation — crafted with care, passion, and precision to keep you stepping 
+        forward in style.
+      </p>
+      <p>
+        From rich leather tones to timeless modern cuts, each pair is a masterpiece designed for 
+        comfort and elegance. Your journey begins with your steps — let them be unforgettable.
+      </p>
+      <button class="about-btn">Learn More</button>
+    </div>
+
+    <div class="about-image">
+      <img src="Media/logo.png" alt="Handmade Shoes">
+    </div>
+  </div>
+</section>
+
+<!-- COLELCTION  -->
+
+<!-- Collection Section -->
+  <section class="collection" id="collection">
+    <h2>Our Collection</h2>
+    <div class="filter-btns">
+      <button data-filter="all">All</button>
+      <button data-filter="black">Black</button>
+      <button data-filter="brown">Brown</button>
+      <button data-filter="others">Others</button>
+    </div>
+
+    <div class="collection-grid">
+      <!-- Black Shoe -->
+      <div class="card black" data-id="1">
+        <img src="Media/Black BootBuckle.jpg" alt="Classic Black">
+        <h3>Classic Black</h3>
+        <p class="price">₦20,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Classic Black', 20000, 'Media/shoe1.jpg')">🛒</button>
+          <button onclick="addToFavorites('Classic Black')">❤️</button>
+          <button onclick="openModal('Classic Black', 'Media/shoe1.jpg', 20000)">👁️</button>
+        </div>
+      </div>
+      <div class="card black" data-id="2">
+        <img src="Media/blackshoe.jpg" alt="Classic Black">
+        <h3>Classic Black</h3>
+        <p class="price">₦20,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Classic Black', 20000, 'Media/shoe1.jpg')">🛒</button>
+          <button onclick="addToFavorites('Classic Black')">❤️</button>
+          <button onclick="openModal('Classic Black', 'Media/shoe1.jpg', 20000)">👁️</button>
+        </div>
+      </div>
+      <div class="card black" data-id="3">
+        <img src="Media/BlackBootJenas.jpg" alt="Classic Black">
+        <h3>Classic Black</h3>
+        <p class="price">₦20,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Classic Black', 20000, 'Media/shoe1.jpg')">🛒</button>
+          <button onclick="addToFavorites('Classic Black')">❤️</button>
+          <button onclick="openModal('Classic Black', 'Media/shoe1.jpg', 20000)">👁️</button>
+        </div>
+      </div>
+      <div class="card black" data-id="4">
+        <img src="Media/BlackBrownBrogues.jpg" alt="Classic Black">
+        <h3>Classic Black</h3>
+        <p class="price">₦20,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Classic Black', 20000, 'Media/shoe1.jpg')">🛒</button>
+          <button onclick="addToFavorites('Classic Black')">❤️</button>
+          <button onclick="openModal('Classic Black', 'Media/shoe1.jpg', 20000)">👁️</button>
+        </div>
+      </div>
+      <div class="card black" data-id="5">
+        <img src="Media/BlackLacedBrogues.jpg" alt="Classic Black">
+        <h3>Classic Black</h3>
+        <p class="price">₦20,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Classic Black', 20000, 'Media/shoe1.jpg')">🛒</button>
+          <button onclick="addToFavorites('Classic Black')">❤️</button>
+          <button onclick="openModal('Classic Black', 'Media/shoe1.jpg', 20000)">👁️</button>
+        </div>
+      </div>
+      <div class="card black" data-id="6">
+        <img src="Media/Black BootBuckle.jpg" alt="Classic Black">
+        <h3>Classic Black</h3>
+        <p class="price">₦20,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Classic Black', 20000, 'Media/shoe1.jpg')">🛒</button>
+          <button onclick="addToFavorites('Classic Black')">❤️</button>
+          <button onclick="openModal('Classic Black', 'Media/shoe1.jpg', 20000)">👁️</button>
+        </div>
+      </div>
+
+      <!-- Brown Shoe -->
+      <div class="card brown" data-id="7">
+        <img src="Media/BrownBootNew.jpg" alt="Brown Leather">
+        <h3>Brown Leather</h3>
+        <p class="price">₦25,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Brown Leather', 25000, 'Media/shoe2.jpg')">🛒</button>
+          <button onclick="addToFavorites('Brown Leather')">❤️</button>
+          <button onclick="openModal('Brown Leather', 'Media/shoe2.jpg', 25000)">👁️</button>
+        </div>
+      </div>
+      <div class="card brown" data-id="8">
+        <img src="Media/brownAnkleBrogues.jpg" alt="Brown Leather">
+        <h3>Brown Leather</h3>
+        <p class="price">₦25,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Brown Leather', 25000, 'Media/shoe2.jpg')">🛒</button>
+          <button onclick="addToFavorites('Brown Leather')">❤️</button>
+          <button onclick="openModal('Brown Leather', 'Media/shoe2.jpg', 25000)">👁️</button>
+        </div>
+      </div>
+      <div class="card brown" data-id="9">
+        <img src="Media/BrownBootNew.jpg" alt="Brown Leather">
+        <h3>Brown Leather</h3>
+        <p class="price">₦25,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Brown Leather', 25000, 'Media/shoe2.jpg')">🛒</button>
+          <button onclick="addToFavorites('Brown Leather')">❤️</button>
+          <button onclick="openModal('Brown Leather', 'Media/shoe2.jpg', 25000)">👁️</button>
+        </div>
+      </div>
+      <div class="card brown" data-id="10">
+        <img src="Media/loafersBrown.jpg" alt="Brown Leather">
+        <h3>Brown Leather</h3>
+        <p class="price">₦25,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Brown Leather', 25000, 'Media/shoe2.jpg')">🛒</button>
+          <button onclick="addToFavorites('Brown Leather')">❤️</button>
+          <button onclick="openModal('Brown Leather', 'Media/shoe2.jpg', 25000)">👁️</button>
+        </div>
+      </div>
+      <div class="card brown" data-id="11">
+        <img src="Media/BootLaacedBrown.jpg" alt="Brown Leather">
+        <h3>Brown Leather</h3>
+        <p class="price">₦25,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Brown Leather', 25000, 'Media/shoe2.jpg')">🛒</button>
+          <button onclick="addToFavorites('Brown Leather')">❤️</button>
+          <button onclick="openModal('Brown Leather', 'Media/shoe2.jpg', 25000)">👁️</button>
+        </div>
+      </div>
+      <div class="card brown" data-id="12">
+        <img src="Media/loafersBrown.jpg" alt="Brown Leather">
+        <h3>Brown Leather</h3>
+        <p class="price">₦25,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Brown Leather', 25000, 'Media/shoe2.jpg')">🛒</button>
+          <button onclick="addToFavorites('Brown Leather')">❤️</button>
+          <button onclick="openModal('Brown Leather', 'Media/shoe2.jpg', 25000)">👁️</button>
+        </div>
+      </div>
+      <div class="card brown" data-id="13">
+        <img src="Media/BrownBootNew.jpg" alt="Brown Leather">
+        <h3>Brown Leather</h3>
+        <p class="price">₦25,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Brown Leather', 25000, 'Media/shoe2.jpg')">🛒</button>
+          <button onclick="addToFavorites('Brown Leather')">❤️</button>
+          <button onclick="openModal('Brown Leather', 'Media/shoe2.jpg', 25000)">👁️</button>
+        </div>
+      </div>
+      <div class="card brown" data-id="14">
+        <img src="Media/BrownBootZip.jpg" alt="Brown Leather">
+        <h3>Brown Leather</h3>
+        <p class="price">₦25,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Brown Leather', 25000, 'Media/shoe2.jpg')">🛒</button>
+          <button onclick="addToFavorites('Brown Leather')">❤️</button>
+          <button onclick="openModal('Brown Leather', 'Media/shoe2.jpg', 25000)">👁️</button>
+        </div>
+      </div>
+
+      <!-- Others -->
+      <div class="card others" data-id="15">
+        <img src="Media/offWhiteBrogues.jpg" alt="Trendy Sneakers">
+        <h3>Others</h3>
+        <p class="price">₦18,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Trendy Sneakers', 18000, 'Media/shoe3.jpg')">🛒</button>
+          <button onclick="addToFavorites('Trendy Sneakers')">❤️</button>
+          <button onclick="openModal('Trendy Sneakers', 'Media/shoe3.jpg', 18000)">👁️</button>
+        </div>
+      </div>
+      <div class="card others" data-id="16">
+        <img src="Media/ColoredBrogues.jpg" alt="Trendy Sneakers">
+        <h3>Others</h3>
+        <p class="price">₦18,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Trendy Sneakers', 18000, 'Media/shoe3.jpg')">🛒</button>
+          <button onclick="addToFavorites('Trendy Sneakers')">❤️</button>
+          <button onclick="openModal('Trendy Sneakers', 'Media/shoe3.jpg', 18000)">👁️</button>
+        </div>
+      </div>
+      <div class="card others" data-id="17">
+        <img src="Media/ChocoBrownLacedShow.jpg" alt="Trendy Sneakers">
+        <h3>Others</h3>
+        <p class="price">₦18,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Trendy Sneakers', 18000, 'Media/shoe3.jpg')">🛒</button>
+          <button onclick="addToFavorites('Trendy Sneakers')">❤️</button>
+          <button onclick="openModal('Trendy Sneakers', 'Media/shoe3.jpg', 18000)">👁️</button>
+        </div>
+      </div>
+      <div class="card others" data-id="18">
+        <img src="Media/offWhiteBrogues.jpg" alt="Trendy Sneakers">
+        <h3>Others</h3>
+        <p class="price">₦18,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Trendy Sneakers', 18000, 'Media/shoe3.jpg')">🛒</button>
+          <button onclick="addToFavorites('Trendy Sneakers')">❤️</button>
+          <button onclick="openModal('Trendy Sneakers', 'Media/shoe3.jpg', 18000)">👁️</button>
+        </div>
+      </div>
+      <div class="card others" data-id="19">
+        <img src="Media/offWhiteBrogues.jpg" alt="Trendy Sneakers">
+        <h3>Others</h3>
+        <p class="price">₦18,000</p>
+        <div class="card-actions">
+          <button onclick="addToCart('Trendy Sneakers', 18000, 'Media/shoe3.jpg')">🛒</button>
+          <button onclick="addToFavorites('Trendy Sneakers')">❤️</button>
+          <button onclick="openModal('Trendy Sneakers', 'Media/shoe3.jpg', 18000)">👁️</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick View Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img id="modal-img" src="" alt="Shoe Image">
+      <h3 id="modal-title"></h3>
+      <p id="modal-price"></p>
+      <button id="modal-add-cart">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div id="toast-container"></div>
+
+
+
+ <!-- ================== CONTACT SECTION ================== -->
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+    <div class="contact-info">
+      <h2>Contact Us</h2>
+      <p>We’d love to hear from you! Whether you have questions, feedback, or custom shoe requests, reach out anytime.</p>
+      <ul>
+        <li><strong>Email:</strong> support@steps.com</li>
+        <li><strong>Phone:</strong> +234 903 8716 426</li>
+        <li><strong>Address:</strong> 45 Allen Avenue, Lagos, Nigeria</li>
+      </ul>
+    </div>
+    <form id="contactForm" class="contact-form">
+      <div class="form-group">
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+        <small class="error-msg"></small>
+      </div>
+      <div class="form-group">
+        <input type="tel" id="phone" name="phone" placeholder="Phone (+234 903 8716 426)" required>
+        <small class="error-msg"></small>
+      </div>
+      <div class="form-group">
+        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+        <small class="error-msg"></small>
+      </div>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================== FOOTER ================== -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-logo">
+      <img src="Media/logo.png" alt="Steps Logo">
+      <span>Steps</span>
+    </div>
+
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-section newsletter">
+      <h3>Subscribe</h3>
+      <input type="email" placeholder="Your Email">
+      <button>Subscribe</button>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    &copy; 2025 Steps. All Rights Reserved.
+  </div>
+</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

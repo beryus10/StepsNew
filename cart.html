@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steps | Cart</title>
+  <link rel="stylesheet" href="cart.css">
+  <link rel="icon" href="Media/logo.png">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">
+      <img src="Media/logo.png" alt="Steps Logo">
+      <span>STEPS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li class="dropdown">
+        <a href="index.html#collection">Collection</a>
+        <div class="dropdown-content">
+          <a href="index.html#collection">All</a>
+          <a href="index.html#black">Black</a>
+          <a href="index.html#brown">Brown</a>
+          <a href="index.html#others">Others</a>
+        </div>
+      </li>
+      <div id="cart-items"></div>
+<p>Total: <span id="cart-total">₦0</span></p>
+
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger -->
+    <div class="hamburger">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <div class="mobile-dropdown" id="index.html#collection">
+      <button class="mobile-dropdown-btn">Collection ▼</button>
+      <div class="mobile-dropdown-content">
+        <a href="index.html#collection">All</a>
+        <a href="index.html#black">Black</a>
+        <a href="index.html#brown">Brown</a>
+        <a href="index.html#others">Others</a>
+      </div>
+    </div>
+    <a href="cart.html">Cart (<span id="cart-count-mobile">0</span>)</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+
+  <!-- Cart Section -->
+  <section class="cart-container">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <div class="cart-summary">
+      Total: $<span id="cart-total">0.00</span>
+    </div>
+  </section>
+
+
+  <script src="cart.js"></script>
+</body>
+</html>
